@@ -1,37 +1,37 @@
 {
- "jeu": "2.4.1.1",
- "releve": "2026-11-17",
- "genere": "2026-11-17",
+ "jeu": "2.4.2.1",
+ "releve": "2026-12-11",
+ "genere": "2026-12-11",
  "paquets": [
   {
    "nom": "Battle Hits",
    "auteur": "POLIROID",
    "page": "https://wgmods.net/5912/",
-   "url": "https://modp.wgcdn.co/media/mod_files/2.4.1.1_BattleHits_2.4.2.zip",
-   "taille": 5333407,
-   "sha256": "fd9461b11be45e61508812cf385d6e043c8897e0f52d39e3e67cbfe332ea1345",
+   "url": "https://modp.wgcdn.co/media/mod_files/2.4.2.1_BattleHits_2.4.3.zip",
+   "taille": 5333522,
+   "sha256": "c13a4c79e5b9922c7187be5532e1128479d61441dce394a474e818de7aaf794d",
    "principal": "me.poliroid.battlehits",
    "mods": [
     {
      "id": "me.poliroid.battlehits",
-     "version": "2.4.2",
+     "version": "2.4.3",
      "nom": "Battle Hits",
-     "chemin": "me.poliroid.battlehits_2.4.2.wotmod",
-     "entree": "mods/2.4.1.1/me.poliroid.battlehits_2.4.2.wotmod"
+     "chemin": "me.poliroid.battlehits_2.4.3.wotmod",
+     "entree": "mods/2.4.2.1/me.poliroid.battlehits_2.4.3.wotmod"
     },
     {
      "id": "me.poliroid.modslistapi",
      "version": "1.8.0",
      "nom": "Modifications list",
      "chemin": "me.poliroid.modslistapi_1.8.0.wotmod",
-     "entree": "mods/2.4.1.1/me.poliroid.modslistapi_1.8.0.wotmod"
+     "entree": "mods/2.4.2.1/me.poliroid.modslistapi_1.8.0.wotmod"
     },
     {
      "id": "net.openwg.gameface",
      "version": "1.2.2",
      "nom": "net.openwg.gameface",
      "chemin": "net.openwg/net.openwg.gameface_1.2.2.wotmod",
-     "entree": "mods/2.4.1.1/net.openwg/net.openwg.gameface_1.2.2.wotmod"
+     "entree": "mods/2.4.2.1/net.openwg/net.openwg.gameface_1.2.2.wotmod"
     }
    ],
    "configs": [],
@@ -41,9 +41,9 @@
    "nom": "Tomato.gg",
    "auteur": "POLIROID",
    "page": "https://wgmods.net/6391/",
-   "url": "https://modp.wgcdn.co/media/mod_files/tomatogg_2026.10.12.1_7zPMYcL.zip",
-   "taille": 7881177,
-   "sha256": "4edac67b1720cef0caf626f845f86e4004d88321195851f00849f59414ed645f",
+   "url": "https://modp.wgcdn.co/media/mod_files/tomatogg_2026.11.22.1_zPFmD8M.zip",
+   "taille": 7882926,
+   "sha256": "f6a0875d8d8848fd6f14b407fd8255aacb01c5002eb11a8480099ad2f3dbefb0",
    "principal": "me.poliroid.tomatogg",
    "mods": [
     {
@@ -89,31 +89,31 @@
    "nom": "PMOD",
    "auteur": "POLIROID",
    "page": "https://wgmods.net/50/",
-   "url": "https://modp.wgcdn.co/media/mod_files/PMOD_ver_81-16_hTzalrU.zip",
-   "taille": 3315629,
-   "sha256": "ad573f0e1dd9e56f56d8123e8fbcb4d0555eb2a2d4bd8ca4e1b9d26fbcb06de9",
+   "url": "https://modp.wgcdn.co/media/mod_files/PMOD_ver_81-18_B8kEWWT.zip",
+   "taille": 3327946,
+   "sha256": "ac469757fdff96675300d23da055c6e916d15c5bbf8a7876737abfffa20f18b0",
    "principal": "me.poliroid.pmod",
    "mods": [
     {
      "id": "me.poliroid.pmod",
-     "version": "1.81.16",
+     "version": "1.81.18",
      "nom": "PMOD",
-     "chemin": "me.poliroid.pmod_1.81.16.wotmod",
-     "entree": "mods/2.4.1.1/me.poliroid.pmod_1.81.16.wotmod"
+     "chemin": "me.poliroid.pmod_1.81.18.wotmod",
+     "entree": "mods/2.4.2.1/me.poliroid.pmod_1.81.18.wotmod"
     },
     {
      "id": "net.openwg.fix.battleresultscache",
      "version": "1.9.0",
      "nom": "net.openwg.fix.battleresultscache",
      "chemin": "net.openwg/net.openwg.fix.battleresultscache_1.9.0.wotmod",
-     "entree": "mods/2.4.1.1/net.openwg/net.openwg.fix.battleresultscache_1.9.0.wotmod"
+     "entree": "mods/2.4.2.1/net.openwg/net.openwg.fix.battleresultscache_1.9.0.wotmod"
     },
     {
      "id": "net.openwg.fix.battleresultsreplays",
      "version": "1.1.0",
      "nom": "net.openwg.fix.battleresultsreplays",
      "chemin": "net.openwg/net.openwg.fix.battleresultsreplays_1.1.0.wotmod",
-     "entree": "mods/2.4.1.1/net.openwg/net.openwg.fix.battleresultsreplays_1.1.0.wotmod"
+     "entree": "mods/2.4.2.1/net.openwg/net.openwg.fix.battleresultsreplays_1.1.0.wotmod"
     }
    ],
    "configs": [
@@ -1620,17 +1620,17 @@
    "nom": "Battle Result Unanonymizer",
    "auteur": "Gravity_Assist",
    "page": "https://wgmods.net/7507/",
-   "url": "https://modp.wgcdn.co/media/mod_files/gravity.unanonymizer.2.4.1.1.1.5.zip",
-   "taille": 271813,
-   "sha256": "726783593c07bfdc185cb384ca61f8819f2bf9df2d92b94b479e8df79302d6e7",
+   "url": "https://modp.wgcdn.co/media/mod_files/gravity.unanonymizer.2.4.2.1.1.5.1.zip",
+   "taille": 85488,
+   "sha256": "ff9f8bd9e0d170e42c19382aabc16bdcd536fd28f0cc45c66770789041caa092",
    "principal": "battle_result_unanonymizer",
    "mods": [
     {
      "id": "battle_result_unanonymizer",
-     "version": "1.5",
+     "version": "1.5.1",
      "nom": "Battle Result Unanonymizer",
-     "chemin": "gravity.unanonymizer.2.4.1.1.1.5.wotmod",
-     "entree": "gravity.unanonymizer.2.4.1.1.1.5.wotmod"
+     "chemin": "gravity.unanonymizer.2.4.2.0.1.5.1.wotmod",
+     "entree": "gravity.unanonymizer.2.4.2.0.1.5.1.wotmod"
     },
     {
      "id": "net.openwg.gameface",
@@ -1638,20 +1638,6 @@
      "nom": "net.openwg.gameface",
      "chemin": "net.openwg.gameface_1.2.2.wotmod",
      "entree": "net.openwg.gameface_1.2.2.wotmod"
-    },
-    {
-     "id": "gravity.error.reporter.log",
-     "version": "1.0.8",
-     "nom": "Error Reporter",
-     "chemin": "gravity.error.reporter.log.1.0.8.wotmod",
-     "entree": "gravity.error.reporter.log.1.0.8.wotmod"
-    },
-    {
-     "id": "gravity.game_service_monitor",
-     "version": "0.1.2",
-     "nom": "Game Service Monitor",
-     "chemin": "gravity.game_service_monitor.2.4.1.0.0.1.2.wotmod",
-     "entree": "gravity.game_service_monitor.2.4.1.0.0.1.2.wotmod"
     }
    ],
    "configs": [],
@@ -1661,41 +1647,27 @@
    "nom": "Pet Gift Auto Claim",
    "auteur": "Gravity_Assist",
    "page": "https://wgmods.net/7438/",
-   "url": "https://modp.wgcdn.co/media/mod_files/gravity.pet_gift_auto_claim.2.4.1.1.2.0.4.zip",
-   "taille": 218740,
-   "sha256": "c7f70c2c61137a64d74a9a1f3a6fec211db382ca68355a073ced125f79f6ec6b",
+   "url": "https://modp.wgcdn.co/media/mod_files/gravity.pet_gift_auto_claim.2.4.2.1.2.0.7.wotmod",
+   "taille": 33583,
+   "sha256": "6564e372f5faf6504964c7f21620ec93a69e344f267e859b147ef5a41a1635aa",
    "principal": "pet.auto.claim",
    "mods": [
     {
      "id": "pet.auto.claim",
-     "version": "2.0.4",
+     "version": "2.0.7",
      "nom": "Pet Auto Claim",
-     "chemin": "gravity.pet_gift_auto_claim.2.4.1.1.2.0.4.wotmod",
-     "entree": "gravity.pet_gift_auto_claim.2.4.1.1.2.0.4.wotmod"
-    },
-    {
-     "id": "gravity.error.reporter.log",
-     "version": "1.0.8",
-     "nom": "Error Reporter",
-     "chemin": "gravity.error.reporter.log.1.0.8.wotmod",
-     "entree": "gravity.error.reporter.log.1.0.8.wotmod"
-    },
-    {
-     "id": "gravity.game_service_monitor",
-     "version": "0.1.2",
-     "nom": "Game Service Monitor",
-     "chemin": "gravity.game_service_monitor.2.4.1.0.0.1.2.wotmod",
-     "entree": "gravity.game_service_monitor.2.4.1.0.0.1.2.wotmod"
+     "chemin": "gravity.pet_gift_auto_claim.2.4.2.1.2.0.7.wotmod",
+     "entree": null
     }
    ],
    "configs": [],
-   "type": "zip"
+   "type": "wotmod"
   },
   {
    "nom": "Responsive Reticle",
    "auteur": "Pruszko",
    "page": "https://wgmods.net/7413/",
-   "url": "https://modp.wgcdn.co/media/mod_files/pruszko.responsive_reticle_1.0.12_jKGpQOG.wotmod",
+   "url": "https://modp.wgcdn.co/media/mod_files/pruszko.responsive_reticle_1.0.12_HsBfkHB.wotmod",
    "taille": 21338,
    "sha256": "97586a5ecaa389a130e48fdef1c32985527de152e312725737d78e73a3156ddd",
    "principal": "com.github.pruszko.responsive_reticle",
@@ -1715,24 +1687,24 @@
    "nom": "Mashka MoE",
    "auteur": "ZxcMashkaUwU",
    "page": "https://wgmods.net/8090/",
-   "url": "https://modp.wgcdn.co/media/mod_files/mashkaMoE.zip",
-   "taille": 809725,
-   "sha256": "3d9797ea97a0999daf44dbb14050e6e02e02fd6930b8f2415615d09d42ededfb",
+   "url": "https://modp.wgcdn.co/media/mod_files/mashkaMoE_1.0.6.1_WGMods.zip",
+   "taille": 1086167,
+   "sha256": "dab3aa704a18c6f447da1b851d5546fe8d0050fae7560c3d3f121497a4e9b14a",
    "principal": "com.mashka.marks",
    "mods": [
-    {
-     "id": "com.mashka.marks",
-     "version": "1.0.1",
-     "nom": "Mashka marks of excellence",
-     "chemin": "mashkamoe_1.0.1.wotmod",
-     "entree": "mashkaMoE/mods/2.4.1.1/mashkamoe_1.0.1.wotmod"
-    },
     {
      "id": "net.openwg.gameface",
      "version": "1.2.2",
      "nom": "net.openwg.gameface",
      "chemin": "net.openwg/net.openwg.gameface_1.2.2.wotmod",
-     "entree": "mashkaMoE/mods/2.4.1.1/net.openwg/net.openwg.gameface_1.2.2.wotmod"
+     "entree": "mashkaMoE/mods/2.4.2.1/net.openwg/net.openwg.gameface_1.2.2.wotmod"
+    },
+    {
+     "id": "com.mashka.marks",
+     "version": "1.0.6.1",
+     "nom": "Mashka marks of excellence",
+     "chemin": "mashkamoe_1.0.6.1.wotmod",
+     "entree": "mashkaMoE/mods/2.4.2.1/mashkamoe_1.0.6.1.wotmod"
     }
    ],
    "configs": [],
@@ -1742,7 +1714,7 @@
    "nom": "Fast Reconnect",
    "auteur": "Pruszko",
    "page": "https://wgmods.net/5473/",
-   "url": "https://modp.wgcdn.co/media/mod_files/FastReconnect_ilAvke5.wotmod",
+   "url": "https://modp.wgcdn.co/media/mod_files/FastReconnect_hyMUEt3.wotmod",
    "taille": 2567,
    "sha256": "c8f545515e6b63b58f1d434c1bd06c84f1bb9c7b90d86fb560ae6d9245d75db5",
    "principal": "com.github.pruszko.fastreconnect",
@@ -1803,8 +1775,8 @@
    "auteur": "Kurzdor",
    "page": "https://github.com/Kurzdor/wotmods-public/tree/HEAD/autoequipmentreturn",
    "url": "https://raw.githubusercontent.com/Kurzdor/wotmods-public/master/autoequipmentreturn/me.kurzdor.autoequipmentreturn_1.5.0.zip",
-   "taille": 327688,
-   "sha256": "6ebef661b24f24a08f6a68435a8866e9e79d8e1d9537ca7ec71764976799765a",
+   "taille": 330293,
+   "sha256": "5368595232c428de09be70b7fcb59f92f94e6ce452c8c09f8f1e4a8aa6e0baee",
    "principal": "me.kurzdor.autoequipmentreturn",
    "mods": [
     {
@@ -1812,28 +1784,28 @@
      "version": "1.7.1",
      "nom": "ModsSettings API",
      "chemin": "izeberg.modssettingsapi_1.7.1.wotmod",
-     "entree": "mods/2.4.1.0/izeberg.modssettingsapi_1.7.1.wotmod"
+     "entree": "mods/2.4.2.1/izeberg.modssettingsapi_1.7.1.wotmod"
     },
     {
      "id": "me.kurzdor.autoequipmentreturn",
      "version": "1.5.0",
      "nom": "Auto Equipment Return",
      "chemin": "me.kurzdor.autoequipmentreturn_1.5.0.wotmod",
-     "entree": "mods/2.4.1.0/me.kurzdor.autoequipmentreturn_1.5.0.wotmod"
+     "entree": "mods/2.4.2.1/me.kurzdor.autoequipmentreturn_1.5.0.wotmod"
     },
     {
      "id": "me.poliroid.modslistapi",
      "version": "1.8.0",
      "nom": "Modifications list",
      "chemin": "me.poliroid.modslistapi_1.8.0.wotmod",
-     "entree": "mods/2.4.1.0/me.poliroid.modslistapi_1.8.0.wotmod"
+     "entree": "mods/2.4.2.1/me.poliroid.modslistapi_1.8.0.wotmod"
     },
     {
      "id": "net.openwg.gameface",
      "version": "1.2.2",
      "nom": "net.openwg.gameface",
      "chemin": "net.openwg.gameface_1.2.2.wotmod",
-     "entree": "mods/2.4.1.0/net.openwg.gameface_1.2.2.wotmod"
+     "entree": "mods/2.4.2.1/net.openwg.gameface_1.2.2.wotmod"
     }
    ],
    "configs": [
@@ -1849,8 +1821,8 @@
    "auteur": "Kurzdor",
    "page": "https://github.com/Kurzdor/wotmods-public/tree/HEAD/badgeoverrider",
    "url": "https://raw.githubusercontent.com/Kurzdor/wotmods-public/master/badgeoverrider/me.kurzdor.badgeoverrider_1.3.1.zip",
-   "taille": 214798,
-   "sha256": "8d282a3eb76eaad65147ec9eed9ed3210446ac6ebfa816fe0f070f458a1e7628",
+   "taille": 213262,
+   "sha256": "a97473834d99b3bcded630986e5662347c428241351a6d04aff0900b499d76dc",
    "principal": "me.kurzdor.badgeoverrider",
    "mods": [
     {
@@ -1858,7 +1830,7 @@
      "version": "1.3.1",
      "nom": "Badge Overrider",
      "chemin": "me.kurzdor.badgeoverrider_1.3.1.wotmod",
-     "entree": "mods/2.4.1.0/me.kurzdor.badgeoverrider_1.3.1.wotmod"
+     "entree": "mods/2.4.2.1/me.kurzdor.badgeoverrider_1.3.1.wotmod"
     }
    ],
    "configs": [
@@ -1874,8 +1846,8 @@
    "auteur": "Kurzdor",
    "page": "https://github.com/Kurzdor/wotmods-public/tree/HEAD/battleequipment",
    "url": "https://raw.githubusercontent.com/Kurzdor/wotmods-public/master/battleequipment/me.kurzdor.battleequipment_3.12.02.zip",
-   "taille": 409283,
-   "sha256": "2be5cef15abdee97b585cc0c94ec09851a9873ba8881c2e3d69616bb22d30155",
+   "taille": 411158,
+   "sha256": "9bebad2b95c8a255d6c27655fde5abbefb2e3af1a965607f6c1d9e00a21b736d",
    "principal": "me.kurzdor.battleequipment",
    "mods": [
     {
@@ -1883,28 +1855,28 @@
      "version": "1.7.1",
      "nom": "ModsSettings API",
      "chemin": "izeberg.modssettingsapi_1.7.1.wotmod",
-     "entree": "mods/2.4.1.0/izeberg.modssettingsapi_1.7.1.wotmod"
+     "entree": "mods/2.4.2.1/izeberg.modssettingsapi_1.7.1.wotmod"
     },
     {
      "id": "me.kurzdor.battleequipment",
      "version": "3.12.02",
      "nom": "Battle Equipment",
      "chemin": "me.kurzdor.battleequipment_3.12.02.wotmod",
-     "entree": "mods/2.4.1.0/me.kurzdor.battleequipment_3.12.02.wotmod"
+     "entree": "mods/2.4.2.1/me.kurzdor.battleequipment_3.12.02.wotmod"
     },
     {
      "id": "me.poliroid.modslistapi",
      "version": "1.8.0",
      "nom": "Modifications list",
      "chemin": "me.poliroid.modslistapi_1.8.0.wotmod",
-     "entree": "mods/2.4.1.0/me.poliroid.modslistapi_1.8.0.wotmod"
+     "entree": "mods/2.4.2.1/me.poliroid.modslistapi_1.8.0.wotmod"
     },
     {
      "id": "net.openwg.gameface",
      "version": "1.2.2",
      "nom": "net.openwg.gameface",
      "chemin": "net.openwg.gameface_1.2.2.wotmod",
-     "entree": "mods/2.4.1.0/net.openwg.gameface_1.2.2.wotmod"
+     "entree": "mods/2.4.2.1/net.openwg.gameface_1.2.2.wotmod"
     }
    ],
    "configs": [
