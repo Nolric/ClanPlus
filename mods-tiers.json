@@ -1991,6 +1991,66 @@
    ],
    "configs": [],
    "type": "wotmod"
+  },
+  {
+   "nom": "Free Camera",
+   "auteur": "Aslain",
+   "page": "https://wgmods.net/46/",
+   "url": "download/mods/aslain.freecamera_1.0.01.wotmod",
+   "taille": 96660,
+   "sha256": "f9066b15af5b595cb4989ad8bac8307c252b1018ebb75d90aea03fc8f181d997",
+   "principal": "aslain.freecamera",
+   "mods": [
+    {
+     "id": "aslain.freecamera",
+     "version": "1.0.01",
+     "nom": "Free Camera",
+     "chemin": "aslain.freecamera_1.0.01.wotmod",
+     "entree": null
+    }
+   ],
+   "configs": [],
+   "type": "wotmod"
+  },
+  {
+   "nom": "Quick Demount",
+   "auteur": "panikaxa",
+   "page": null,
+   "url": "download/mods/panikaxa.quick_demount_2.2.0.wotmod",
+   "taille": 149485,
+   "sha256": "ab3ed05b18d6f6ae8bb9e7409c6ac971b433ba9faa40f04c56756c34106fcede",
+   "principal": "panikaxa.quick_demount_2.0",
+   "mods": [
+    {
+     "id": "panikaxa.quick_demount_2.0",
+     "version": "2.2.0",
+     "nom": "Quick Demount 2.0",
+     "chemin": "panikaxa.quick_demount_2.2.0.wotmod",
+     "entree": null
+    }
+   ],
+   "configs": [],
+   "type": "wotmod"
+  },
+  {
+   "nom": "iyouxin mod",
+   "auteur": "POLIROID",
+   "page": null,
+   "url": "download/mods/me.poliroid.iyouxin_mod_1.6.2.wotmod",
+   "taille": 729377,
+   "sha256": "b564ac01db0f5150ff67bb7b360b4b4d97f667df4628890d7bcee770488846c5",
+   "principal": "me.poliroid.iyouxin_mod",
+   "mods": [
+    {
+     "id": "me.poliroid.iyouxin_mod",
+     "version": "1.6.2",
+     "nom": "iyouxin_mod",
+     "chemin": "me.poliroid.iyouxin_mod_1.6.2.wotmod",
+     "entree": null
+    }
+   ],
+   "configs": [],
+   "type": "wotmod"
   }
  ],
  "liens": [
@@ -2083,6 +2143,38 @@
     "requiert": [],
     "fr": "Ctrl+K : retour immédiat à l'écran de connexion après une coupure.",
     "en": "Ctrl+K: straight back to the login screen after a connection loss."
+   },
+   {
+    "id": "aslain.freecamera",
+    "nom": "Free Camera",
+    "auteur": "Aslain",
+    "requiert": [
+     "modsettings",
+     "me.poliroid.modslistapi",
+     "net.openwg.gameface"
+    ],
+    "fr": "Caméra libre au garage et dans les replays, pour tes captures et tes vidéos (Maj gauche + F3).",
+    "en": "A free camera in the garage and in replays, for screenshots and videos (Left Shift + F3)."
+   },
+   {
+    "id": "panikaxa.quick_demount_2.0",
+    "nom": "Quick Demount",
+    "auteur": "panikaxa",
+    "requiert": [],
+    "fr": "Un équipement déjà monté sur un autre char ? Il le démonte de l'autre en un clic.",
+    "en": "Equipment already fitted on another tank? It demounts it from that tank in one click."
+   },
+   {
+    "id": "me.poliroid.iyouxin_mod",
+    "nom": "iyouxin mod",
+    "auteur": "POLIROID",
+    "requiert": [
+     "modsettings",
+     "me.poliroid.modslistapi",
+     "net.openwg.gameface"
+    ],
+    "fr": "Règle la taille, en bataille, du journal des dégâts, du total de la bataille et des rubans.",
+    "en": "Resizes the damage log, the battle totals and the event ribbons in battle."
    }
   ]
  }
