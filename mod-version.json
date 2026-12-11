@@ -16,9 +16,9 @@
     }
   },
   "launcher": {
-    "version": "1.0.3",
-    "file": "download/ClanPlus.exe?v=46076755",
-    "size": 993280,
-    "sha256": "167843194991cdae8ba7298172d27cec7b686f948d4454229f469a0d4d586a32"
+    "version": "1.0.4",
+    "file": "download/ClanPlus.exe?v=3302a07e",
+    "size": 1016320,
+    "sha256": "e2d703c08e622e3c0024464a07502285baeca7b63e89efb3794b8888709cd55c"
   }
 }

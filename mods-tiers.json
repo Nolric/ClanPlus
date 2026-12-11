@@ -1946,6 +1946,51 @@
    ],
    "configs": [],
    "type": "wotmod"
+  },
+  {
+   "nom": "Mods Settings",
+   "auteur": "Clan Plus",
+   "page": null,
+   "url": "download/mods/modsettings_1.0.2.wotmod",
+   "taille": 122521,
+   "sha256": "479abd57fb554998d808ce27ef9f32faf56d211385f4b11b51a0d754ccfec9ce",
+   "principal": "modsettings",
+   "mods": [
+    {
+     "id": "modsettings",
+     "version": "1.0.2",
+     "nom": "Mods Settings",
+     "chemin": "modsettings_1.0.2.wotmod",
+     "entree": null
+    }
+   ],
+   "configs": [],
+   "remplace": [
+    "izeberg.modssettingsapi",
+    "aslain.modmenu",
+    "aslain.modssettingsbridge"
+   ],
+   "type": "wotmod"
+  },
+  {
+   "nom": "Auto Rewards",
+   "auteur": "Clan Plus",
+   "page": null,
+   "url": "download/mods/autorewards_1.0.0.wotmod",
+   "taille": 26993,
+   "sha256": "53b0fa88c4c9f6901082d24cd01c87459b4ee889a094adf73207dbfc610b999b",
+   "principal": "autorewards",
+   "mods": [
+    {
+     "id": "autorewards",
+     "version": "1.0.0",
+     "nom": "Auto Rewards",
+     "chemin": "autorewards_1.0.0.wotmod",
+     "entree": null
+    }
+   ],
+   "configs": [],
+   "type": "wotmod"
   }
  ],
  "liens": [
@@ -1959,5 +2004,86 @@
    "nom": "OldSkools ProMod (installeur)",
    "page": "https://wgmods.net/535/"
   }
- ]
+ ],
+ "modpack": {
+  "fr": "Les mods que j'utilise avec Clan Plus, prêts pour le jeu {jeu}.",
+  "en": "The mods I play with alongside Clan Plus, ready for game {jeu}.",
+  "mods": [
+   {
+    "id": "modsettings",
+    "nom": "Mods Settings",
+    "auteur": "Clan Plus",
+    "requiert": [
+     "me.poliroid.modslistapi",
+     "net.openwg.gameface"
+    ],
+    "fr": "Une seule fenêtre au garage pour régler tous tes mods.",
+    "en": "One window in the garage to set up all your mods."
+   },
+   {
+    "id": "autorewards",
+    "nom": "Auto Rewards",
+    "auteur": "Clan Plus",
+    "requiert": [],
+    "fr": "Récupère seul le Ravitaillement du clan, les cadeaux et la synergie du compagnon, les sacs des fêtes.",
+    "en": "Claims Clan Supply rewards, companion gifts and synergy, and Holiday Ops sacks for you."
+   },
+   {
+    "id": "me.poliroid.battlehits",
+    "nom": "Battle Hits",
+    "auteur": "POLIROID",
+    "requiert": [],
+    "fr": "Revois au garage les tirs que tu as donnés et reçus en bataille.",
+    "en": "Review in the garage the shots fired by and at you in battle."
+   },
+   {
+    "id": "me.poliroid.tomatogg",
+    "nom": "Tomato.gg",
+    "auteur": "POLIROID",
+    "requiert": [],
+    "fr": "Envoie tes batailles sur Tomato.gg : historique, progression des marques, équipements.",
+    "en": "Sends your battles to Tomato.gg: battle log, MoE progress, loadouts."
+   },
+   {
+    "id": "com.mashka.marks",
+    "nom": "Mashka MoE",
+    "auteur": "ZxcMashkaUwU",
+    "requiert": [],
+    "fr": "Ton pourcentage de marque en bataille, et sa courbe sur tes 40 dernières batailles.",
+    "en": "Your Marks of Excellence percentage in battle, charted over your last 40 battles."
+   },
+   {
+    "id": "me.kurzdor.battleequipment",
+    "nom": "Battle Equipment",
+    "auteur": "Kurzdor",
+    "requiert": [],
+    "fr": "Montre en bataille le jeu d'équipements monté sur ton char.",
+    "en": "Shows your current equipment preset in battle."
+   },
+   {
+    "id": "me.kurzdor.autoequipmentreturn",
+    "nom": "Auto Equipment Return",
+    "auteur": "Kurzdor",
+    "requiert": [],
+    "fr": "Retour automatique des équipements, avec WoT Plus.",
+    "en": "Automatic equipment return, with WoT Plus."
+   },
+   {
+    "id": "com.github.pruszko.responsive_reticle",
+    "nom": "Responsive Reticle",
+    "auteur": "Pruszko",
+    "requiert": [],
+    "fr": "Un réticule bien plus réactif : de 100 ms à 1 ms de latence (visée serveur coupée).",
+    "en": "A far more responsive reticle: input lag from 100 ms down to 1 ms (server aim off)."
+   },
+   {
+    "id": "com.github.pruszko.fastreconnect",
+    "nom": "Fast Reconnect",
+    "auteur": "Pruszko",
+    "requiert": [],
+    "fr": "Ctrl+K : retour immédiat à l'écran de connexion après une coupure.",
+    "en": "Ctrl+K: straight back to the login screen after a connection loss."
+   }
+  ]
+ }
 }
